@@ -324,7 +324,7 @@ export function apply(ctx) {
       'Build an art-magazine style PowerPoint (.pptx) from photographs plus copy, in one call. '
       + 'Use it whenever the user supplies images and text and wants a deck, brochure-like presentation, brand book, '
       + 'portfolio, or 艺术杂志感 PPT: pass the image paths and the copy, and the page types (cover, contents, chapter divider, '
-      'photo-and-text spread, full-bleed photo, photo grid, pull-quote, numbers page, closing) are chosen from the content. '
+      + 'photo-and-text spread, full-bleed photo, photo grid, pull-quote, numbers page, closing) are chosen from the content. '
       + 'Output uses an editorial grid: warm paper, hairline rules, bilingual small-caps labels, serif display type, page numbers. '
       + 'Keep the copy close to what the user wrote; split it into sections with a blank line between paragraphs. '
       + 'After the call, declare the returned path with the present tool so the user can open it.',
