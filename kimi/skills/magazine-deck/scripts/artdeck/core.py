@@ -84,7 +84,7 @@ PALETTES = {
     },
     "night": {
         "bg": "#141210",
-        "ink": "##F0E9D9",
+        "ink": "#F0E9D9",
         "muted": "#A2977F",
         "rule": "#3B352C",
         "accent": "#C0824F",
