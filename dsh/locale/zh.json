@@ -1,1 +1,7 @@
-PLACEHOLDER_LOCALE_ZH
+{
+  "meta": {
+    "title": "杂志风 PPT",
+    "description": "把图片和文案一次生成艺术杂志感的 PowerPoint：编辑网格、衬线大标题、中英双语小标签、图文跨页、引言页与数字页。",
+    "detail": "docs/DETAIL.md"
+  }
+}

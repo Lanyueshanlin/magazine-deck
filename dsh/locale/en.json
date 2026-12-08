@@ -1,1 +1,7 @@
-PLACEHOLDER_LOCALE_EN
+{
+  "meta": {
+    "title": "Magazine Deck",
+    "description": "Turns photographs and copy into an art-magazine style PowerPoint deck: editorial grid, serif display type, bilingual labels, photo spreads, pull quotes and a numbers page.",
+    "detail": "docs/DETAIL.md"
+  }
+}
