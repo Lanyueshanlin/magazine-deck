@@ -1,0 +1,33 @@
+{
+  "name": "magazine-deck",
+  "version": "1.0.1",
+  "description": "十三画册：把照片和文案一键排成 16:9 艺术画册 PPT——暖纸底、细线分栏、衬线大标题、满版大图，封面、目录、章节扉页、图文跨页、图片墙、引言、数字页自动编排，五种色调主题。",
+  "keywords": ["十三画册", "画册", "杂志风PPT", "杂志感", "作品集", "排版", "editorial", "deck", "python-pptx"],
+  "author": "揽月山林 LYSL",
+  "homepage": "https://github.com/Lanyueshanlin/lysl-assets",
+  "skills": "./skills/",
+  "skillInstructions": "当用户要把图片和文案做成画册、杂志感/杂志风/editorial 风格的 PPT（或提到十三画册）时，读取 magazine-deck 技能：把素材整理成 JSON spec，用 python3 显式调用技能 scripts/ 下的 make_deck.py 生成 .pptx（依赖 python-pptx 与 Pillow），输出到 /mnt/agents/output/ 并交付文件。不要凭记忆手写版式代码，一律走引擎；生成失败要如实报错，不要声称已生成。",
+  "interface": {
+    "defaultLocale": "zh-CN",
+    "locales": "./locales/",
+    "displayName": "十三画册",
+    "shortDescription": "照片一键排成画册",
+    "longDescription": "照片和文案攒够了，就差一本拿得出手的画册。十三画册替你完成最后一步：素材丢进来，一键排成 16:9 的艺术画册——暖纸底色、细线分栏、衬线大标题、满版大图，封面、目录、章节扉页、图文跨页、图片墙、引言、数字页按内容自动编排，暖白、石墨、苔绿、陶土、夜色五种色调随场景切换。图片按比例裁切、保主体、统一色调，不拉伸、不土味。作品集、项目册、品牌故事、宠物印象——素材齐，剩下的交给它。",
+    "developerName": "揽月山林 LYSL",
+    "websiteURL": "https://github.com/Lanyueshanlin",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/Lanyueshanlin/lysl-assets@main/magazine-deck-icon.svg",
+    "category": "PRODUCTIVITY",
+    "brandColor": {"light": "#FF9500", "dark": "#FF9500"},
+    "tryPrompts": [
+      "把这些照片和文案排成一本画册，暖白主题",
+      "用我发的照片做一本作品集画册",
+      "宠物照片加文字，排成画册送朋友"
+    ],
+    "skillOverrides": {
+      "magazine-deck": {
+        "displayName": "十三画册引擎",
+        "description": "照片和文案一键排成 16:9 艺术画册，自动选版式，五种色调"
+      }
+    }
+  }
+}

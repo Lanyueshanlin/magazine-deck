@@ -1,0 +1,17 @@
+{
+  "displayName": "SHISAN Folio",
+  "shortDescription": "Photos to art folios",
+  "longDescription": "Your photos and copy are ready — the missing piece is a folio worth showing. SHISAN Folio finishes it in one pass: a 16:9 art booklet with warm paper tones, hairline rules, serif headings and full-bleed spreads. Cover, contents, dividers, photo spreads, grids, quotes and stats pages compose automatically, in five palettes (paper, mono, moss, clay, night). Images crop to frame with subject-safe focus and unified toning, never stretched. Bring the material; it does the rest.",
+  "developerName": "Lanyueshanlin LYSL",
+  "tryPrompts": [
+    "Turn these photos and copy into a folio, paper theme",
+    "Make a portfolio booklet from my uploaded photos",
+    "Lay out my pet photos and captions as a gift booklet"
+  ],
+  "skillOverrides": {
+    "magazine-deck": {
+      "displayName": "SHISAN Folio engine",
+      "description": "Compose 16:9 art folios from photos and copy, auto layouts, five palettes"
+    }
+  }
+}
