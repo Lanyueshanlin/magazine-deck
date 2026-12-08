@@ -1,0 +1,35 @@
+{
+  "name": "dsh-magazine-deck",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Art-magazine PowerPoint deck builder: images plus copy in, editorial .pptx out.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "deck/make_deck.py",
+    "deck/artdeck/*.py"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

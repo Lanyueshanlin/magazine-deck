@@ -1,0 +1,4 @@
+- insert:
+    - id: magazine-deck
+      name: dsh-magazine-deck
+      config: {}
